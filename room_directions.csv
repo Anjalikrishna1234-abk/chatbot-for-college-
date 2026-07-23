@@ -1,0 +1,15 @@
+room name,direction,image.jpg
+library,"Enter through the main entrance Take the staircase near the entrance. After the staircase, go straight ahead.The library is on the ground floor. It will be your destination",b.jpeg
+principal room,"From the main entrance, take the elevator to the first floor. Once you reach the second floor, turn right. The principal’s room will be there",d.jpeg
+office,"From the main entrance, take the elevator to the second floor. Once you reach the second floor, turn right. The principal’s room is located there, and the office room is nearby. You have reached your destination.",d.jpeg
+main seminar hall,"From the main entrance, take the staircase to the Second floor. After reaching the second floor, turn right and walk straight. The seminar hall is located there.",d.jpeg
+cooperative society,"From the main entrance on the first floor, go down the stairs to the ground floor. Then turn left end will be your destination",b.jpeg
+cgpu room,"From the main entrance, take the elevator to the second floor. After reaching the second floor, turn right and walk straight to the seminar hall. Near the seminar hall, there is a staircase to the first floor. Go down that staircase. The CGPU room is located there.",i.jpeg
+ccf lab,"From the main entrance, take the elevator to the second floor. After reaching the second floor, turn right and walk straight to the seminar hall. Near the seminar hall, there is a staircase to the first floor. Go down that staircase. The CCF lab is located there",i.jpeg
+common room,"From the main entrance, take the elevator to the third floor. After reaching the third floor, turn left and walk straight. Then turn left again. The first room there is your destination.",a.jpeg
+cse hod room,"From the main entrance, go to the 4th floor using the elevator. Take the first left, then the second left. The first room is the HOD CSE room.",g.jpeg
+ece hod room,"From the main entrance, use the elevator to reach the 2nd floor. After reaching the 2nd floor, turn left, then turn left again.The first room is the ECE HOD room.",d.jpeg
+electrical circuit lab,"From the main entrance, turn left and go straight. The first room there is the Electrical Circuit Lab.",i.jpeg
+litaa seminar hall,"From the main entrance, take the elevator to the 4th floor. After reaching the 4th floor, turn right. The first room is the LITAA Seminar Hall.",a.jpeg
+microprocessor and controller lab,"From the main entrance, go to the 4th floor using the elevator. Take the left and the first room is the microprocessor and microcontroller lab",g.jpeg
+pta seminar hall,"From the main entrance, take the elevator to the 4th floor. Then turn right, and the first room is the PTA seminar hall.",g.jpeg

@@ -1,0 +1,128 @@
+Welcome to LBS College of Engineering and Technology.
+
+Courses Offered by the College
+
+The college offers a wide range of academic programs in engineering and technology at different levels. 
+At the undergraduate level, the institution provides B.Tech programs in Computer Science and Engineering (CSE), 
+Electronics and Communication Engineering (ECE), Information Technology (IT), Applied Electronics and Instrumentation Engineering (AEI),
+and Civil Engineering (CE). For postgraduate studies, the college offers M.Tech programs in Computer Science and Engineering and Signal Processing. 
+In addition, Ph.D. programs are available in specialized research areas such as Computer Science and Engineering and Communication Engineering. 
+Starting from the academic year 2024–2025, the college has also introduced Diploma programs in Computer Science Engineering, 
+Electronics and Communication Engineering, and Civil Engineering.
+
+Affiliation of the College
+
+The college is affiliated with APJ Abdul Kalam Technological University (KTU), which is located in Thiruvananthapuram, Kerala. 
+As an affiliated institution, the college follows the curriculum, academic regulations, and examination system prescribed by KTU. 
+The university ensures that the academic standards of affiliated colleges remain consistent and aligned with modern engineering education requirements.
+
+NBA Accreditation
+
+The college has received NBA (National Board of Accreditation) accreditation, which is an important recognition for engineering programs in India. 
+NBA accreditation signifies that the academic programs offered by the college meet high standards in terms of curriculum design, 
+faculty quality, infrastructure, and learning outcomes. This accreditation enhances the credibility of the institution and ensures that 
+students receive quality technical education.
+
+Location of the College
+
+The college is located at Poojappura in Thiruvananthapuram, Kerala (PIN: 695012). 
+The campus is situated in a well-connected part of the city, making it easily accessible by public transportation and road networks. 
+Its central location provides students with convenient access to academic resources, industries, and other facilities in the capital city of Kerala.
+
+Autonomous Status
+
+The college operates under the academic framework of its affiliating university, APJ Abdul Kalam Technological University. 
+While it follows the university’s curriculum and guidelines, the institution continuously works towards improving academic quality, 
+research activities, and infrastructure to provide students with a modern learning environment.
+
+Undergraduate Programs (B.Tech)
+
+The institution offers B.Tech programs, which are four-year undergraduate engineering degrees. 
+These programs are designed to provide strong theoretical knowledge combined with practical skills. 
+Students are trained in modern technologies, engineering concepts, and problem-solving approaches to prepare them for careers in industry, 
+research, and higher education.
+
+Postgraduate Programs (M.Tech)
+
+For students who wish to specialize further in engineering fields, the college offers M.Tech programs. 
+These postgraduate programs focus on advanced technical knowledge, research skills, and innovation. 
+The M.Tech programs available include Computer Science and Engineering and Signal Processing, which are highly 
+relevant fields in today’s technology-driven world.
+
+Diploma Programs
+
+From the academic year 2024–2025, the college has introduced Diploma programs in engineering disciplines such as Computer Science Engineering, 
+Electronics and Communication Engineering, and Civil Engineering. These programs aim to provide foundational technical education and practical 
+training for students who wish to enter the engineering field at an earlier stage.
+
+Research and Ph.D. Programs
+
+The college supports research activities through its Ph.D. programs in areas such as Computer Science and Engineering and 
+Communication Engineering. These programs allow scholars to conduct advanced research under the guidance of experienced 
+faculty members and contribute to the development of new technologies and scientific knowledge.
+
+Management of the College
+
+The institution is managed by the LBS Centre for Science and Technology, which is a government organization under 
+the Government of Kerala. The centre oversees academic and administrative operations and ensures that the college maintains
+
+Admission for BTech:
+Minimum percentage required : For B.Tech admission through KEAM, you generally need a minimum of 45% marks in PCM (relaxation for reserved categories as per government norms).
+
+Age limit : As per KEAM norms, candidates should have completed 17 years of age as of the 31st of December of the admission year.
+
+Relaxation for reserved category students- Yes, the college follows Government of Kerala reservation policies. Fee concessions are also available for SC/ST/OEC category students, especially for diploma programs.
+
+Is entrance exam mandatory for all courses
+B.Tech: Yes, KEAM rank is mandatory.
+M.Tech: Yes, GATE score is required.
+Ph.D.: Yes, you must appear for an institute-level test/interview.
+Diploma: Admission is usually based on marks in the qualifying examination (SSLC/ITI).
+
+How can I apply for admission-23. - For B.Tech: Apply through the official CEE Kerala website (cee.kerala.gov.in) for KEAM, followed by centralised counselling.
+For M.Tech: Qualify GATE, then apply directly to LBSITW or through the centralised process.
+For Ph.D.: Check the LBSITW website for notifications and apply directly.
+For Diploma: Applications can be submitted online or in person at the college. Spot admissions are also conducted.
+
+Is the application form available online- Yes, for most programs. KEAM applications are on the CEE site. For diploma and direct admission queries, our college website (lbsitw.ac.in) has the details.
+
+Can I apply offline- For diploma courses, yes. You can submit your application in person at the college campus in Poojappura.
+
+What is the application fee-The fee varies by course and category. For KEAM, it is as per CEE norms. For diploma spot admissions, please check with the admission committee.
+
+How can I pay the application fee- Payment can be made online via the respective portals or through bank challans as per the instructions in the application notification.
+
+Is there a counselling process- Yes, for government merit seats in B.Tech, there is a centralized counselling process conducted by CEE, Kerala.
+
+Fee structure of BTech-  As a government college, the fees are highly subsidized and affordable. For the exact fee structure, please refer to the official LBSITW website 
+
+Is the fee payable annually or semester-wise- Fees are typically payable annually at the time of admission.
+
+Is hostel facility available- Yes, being a women's college, we have safe and secure hostel facilities for students.
+
+Is hostel fee included in tuition fee- No, hostel and mess fees are separate.
+
+Is WiFi available in hostel-Yes, the campus has Wi-Fi internet connectivity, including in the hostels. For more details lbsitw hostel website.
+
+What is the college website- Our official website is: www.lbsitw.ac.in.
+
+Are sports facilities available- Yes, we encourage sports and have facilities for various indoor and outdoor games.
+
+How can I apply for scholarship- After admission, our college office will guide you through the scholarship application process.
+
+Is there a training and placement cell-  Yes, our CGPU is very active. You can contact the Training & Placement Officer for more details.
+
+When was the college established- The college started functioning in 2001.
+
+Is attendance compulsory- Yes, as per KTU norms, a minimum of 75% attendance is mandatory to appear for university exams.
+
+What is the principal's email ID- The principal's email is: principal@lbsitw.ac.in
+
+What companies visit for placement- Many reputed companies visit our campus. The placement cell has a modern air-conditioned seminar hall that can seat 300 students, computer labs for online tests, and dedicated interview rooms to host recruitment drives.
+
+Are there any student clubs- Absolutely! We have various technical and non-technical clubs, such as the Game Development Club (GDC LBSITW) , IEEE student chapter, and more, to foster holistic development.
+
+Is the fee payable annually or semester-wise- Fees are typically payable annually at the time of admission.
+
+Is scholarship available for SC/ST students- Yes, SC/ST students are eligible for fee concessions and government scholarships.
+"""
